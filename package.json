@@ -1,0 +1,14 @@
+{
+  "name": "quirk-run",
+  "version": "1.0.0",
+  "private": true,
+  "description": "QUIRK RUN, an unofficial Quirkies fan game: an original retro maze game in an arcade cabinet.",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/server-test.js && node test/quirk-test.js && node test/bones-test.js && node test/cans-test.js && node test/ticket-test.js && node test/audio-test.js && node test/assets-test.js",
+    "test:e2e": "node test/quirk-e2e.js && node test/ticket-e2e.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
